@@ -1,0 +1,4 @@
+﻿interface:
+  display_name: "Classify Knowledge Source"
+  short_description: "Classify posts and sources into durable notes"
+  default_prompt: "Use $classify-knowledge-source to classify this article as a knowledge source and create a structured note."
