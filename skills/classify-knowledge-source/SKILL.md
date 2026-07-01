@@ -1,4 +1,4 @@
-﻿---
+---
 name: classify-knowledge-source
 description: Classify posts, articles, links, documentation, papers, social posts, videos, and other knowledge sources into structured Markdown notes with reliability scoring. Use when Codex is asked to register, classify, summarize, score, compare, or ingest a source into an Obsidian vault, Markdown knowledge base, or durable memory workflow.
 ---
@@ -53,7 +53,3 @@ Every persisted note must include:
 - summary
 - applicability
 - risks or limitations
-
-## Escalation Path
-
-Start with this skill and Markdown notes. Add a CLI only when validation, deduplication, reporting, or indexing becomes repetitive. Add MCP only when multiple clients need tool-level access to the same knowledge base.
